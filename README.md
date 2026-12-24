@@ -10,23 +10,21 @@ Play in any language your GM speaks. The manuscript is in Korean, but only the G
 
 > **Spoiler warning** · Leave `GM-ONLY.md` closed. Attach it to your GM’s chat when you’re ready to play.
 
-> **Night shift log · December 24**
+> “Welcome to First Snow Department Store!”
 >
-> `22:00`　Locked the front doors. First Snow is closed for good.<br>
-> `00:00`　The last bell rang. Snow began to fall beneath the glass roof.<br>
-> `00:00`　Found Mr. G by the letter-writing desk. Pulled the emergency bell.<br>
-> `00:00`　That’s odd.<br>
-> `00:00`　That same snowflake is still hanging in front of me.
+> You’ve just locked the doors behind the last customer. Someone is welcoming *you*.
 
-Tonight, it’s your job to turn out the lights at First Snow Department Store for the very last time.
+It’s ten o’clock on Christmas Eve. First Snow has closed for good. As tonight’s shift supervisor, you’ll turn out the lights after the midnight ceremony.
 
-A moment ago, Mr. G was laughing. Now he lies murdered beside the desk. Just above his head, a great golden star sits at a crooked angle. A thin streak of red runs from its tip to the floor.
+But first, your three coworkers and Mr. G, the neighborhood mail carrier, have opened the store for one last customer. After all those years of wrapping other people’s presents, it’s your turn to pick one.
 
-Three people look down from the balcony. One of them whispers,
+At midnight, the sleighs overhead send a flurry of paper snow drifting through the atrium.
 
-> “Only snow was supposed to fall from up there.”
+**Instead of “Merry Christmas,” you hear a scream from the balcony.**
 
-The emergency bell at First Snow works a small miracle. It catches a single moment in the glass and lets you walk around inside it.
+Mr. G lies motionless by the letter-writing desk. You pull the emergency bell. A snowflake stops inches from your face.
+
+The glass at First Snow holds a perfect copy of the moment the bell rang. While time stands still outside, the four of you wearing silver badges can walk and talk inside that moment.
 
 **You have until that snowflake hits the floor. Take all the time you need.**
 
@@ -36,13 +34,13 @@ The emergency bell at First Snow works a small miracle. It catches a single mome
 2. Start a fresh chat with an AI that can read the full Korean manuscript. **Attach `GM-ONLY.md` without opening it.** It contains the solution.
 3. Send the prompt below. To play in another language, write it in that language or add a line naming the language you want.
 
-> Run *Midnight at First Snow* for me as the sole player. Read the entire attached manuscript privately, through the last line after §11. If you can’t read it all, tell me before we start. Otherwise, begin with the opening scene only. Keep the mystery secret and let me decide what to do next.
+> Run *Midnight at First Snow* for me as the sole player. Read the entire GM manuscript privately through the last line after §11. If you can’t read it all, tell me before we start. Begin in my language with the 10 p.m. scene in §2A only. Wait for my reply. Continue one scene at a time.
 
 ## Follow your own leads
 
 The AI plays the people in the store. You decide where to go, what to examine, and who gets to hear what.
 
-> “I’d like a word with the person who just spoke. In private.”<br>
+> “I’d like to speak to the model maker in private.”<br>
 > “I’ll stand where they stood. Can I see the desk from here?”<br>
 > “Which parts of that story did they actually see?”
 

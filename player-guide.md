@@ -10,7 +10,7 @@
 2. Attach `GM-ONLY.md` to that chat without opening it yourself. The GM needs only this one file.
 3. Tell the GM your preferred language and send this request in your own words or copy it directly.
 
-> Run *Midnight at First Snow* for me as the sole player. Read the entire attached manuscript privately, through the last line after §11. If you can’t read it all, tell me before we start. Otherwise, begin with the opening scene only. Keep the mystery secret and let me decide what to do next.
+> Run *Midnight at First Snow* for me as the sole player. Read the entire GM manuscript privately through the last line after §11. If you can’t read it all, tell me before we start. Begin in my language with the 10 p.m. scene in §2A only. Wait for my reply. Continue one scene at a time.
 
 The GM translates dialogue, notes, evidence, and hints as you play. You can switch languages mid-scene. If the AI cannot read the whole file, use a chat that can accept the complete manuscript before starting.
 
@@ -22,6 +22,10 @@ The viewer is optional. Say “Please describe all the evidence in chat” to pl
 - When the GM gives you four digits, enter them and press **Enter** or select the envelope. You never need to guess a code.
 - Use **+** to open another envelope. Select a number to return to one you’ve opened. The magnifying glass enlarges the picture or fits it to the window.
 - Tell the GM what you tried and what you noticed. The viewer and the chat don’t share a screen. Reloading the page clears the open envelopes, so keep the codes in your notes.
+
+## Get to know the store
+
+Answer Mr. G in your own words. You can ask the GM who someone is, how you know them, or what just happened. The scene waits while the GM explains.
 
 ## Investigate in your own words
 
