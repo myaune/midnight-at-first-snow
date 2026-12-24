@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="480" viewBox="0 0 720 480" role="img" aria-label="6102">
+<title>6102</title>
+<defs><linearGradient id="silver" x2="1" y2="0.85"><stop offset="0" stop-color="#809fb7"/><stop offset="0.25" stop-color="#f4fcff"/><stop offset="0.5" stop-color="#92a9bc"/><stop offset="0.75" stop-color="#fff"/><stop offset="1" stop-color="#7b98ad"/></linearGradient><linearGradient id="sheen" x2="1" y2="0.85"><stop offset="0" stop-color="#7e9eb6"/><stop offset="0.3333333333333333" stop-color="#dcebf6"/><stop offset="0.6666666666666666" stop-color="#abc2d1"/><stop offset="1" stop-color="#ecfbff"/></linearGradient></defs>
+<rect x="0" y="0" width="720" height="480" fill="#ffffff" rx="0" stroke="none" stroke-width="1"/>
+<g transform="translate(360 240) scale(1)"><circle cx="0" cy="0" r="165" fill="url(#silver)" stroke="#25364c" stroke-width="6"/><circle cx="0" cy="0" r="147" fill="url(#sheen)" stroke="#25364c" stroke-width="3"/><circle cx="0" cy="0" r="133" fill="none" stroke="#f6faff" stroke-width="4"/><path d="M0 -111 Q9 -15 91 0Q9 12 0 111Q-9 12 -91 0Q-9 -15 0 -111Z" fill="#ffffff" stroke="#819aaa" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M-144 -24A148 148 0 0 1 -39 -141" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg>
