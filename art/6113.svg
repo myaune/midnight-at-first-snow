@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 290" width="960" height="290" role="img" aria-label="6113">
+<title>6113</title>
+<rect width="960" height="290" fill="white"/>
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M320 24V268M640 24V268" fill="none" stroke="#e6ddca" stroke-width="2"/>
+<g transform="translate(160 145)">
+<path d="M0 -121 L34 -43L121 -37L54 19L75 104L0 58L-75 104L-54 19L-121 -37L-34 -43Z" fill="#f5c253" stroke="#99602c" stroke-width="5"/>
+<path fill="#d2932d" d="M0 -121V0L34 -43ZM121 -37L0 0L54 19ZM75 104L0 0V58ZM-75 104L0 0L-54 19ZM-121 -37L0 0L-34 -43Z"/>
+<path fill="#84929b" d="M73 99L54 19L38 14L44 30L32 26L46 50L37 49L44 65L36 68L46 82Z"/>
+<path d="M55 72L44 43 M62 83L59 67" fill="none" stroke="#dde3e8" stroke-width="4"/></g>
+<g transform="translate(480 145)">
+<rect x="-110" y="-80" width="220" height="164" rx="8" stroke="#792620" fill="#af342d" stroke-width="5"/>
+<rect x="-98" y="-68" width="196" height="140" rx="3" stroke="#d56a4c" fill="none" stroke-width="3"/>
+<path d="M-70 48L-21 1L-32 4L8 -20L58 -53L49 -39L77 -49L22 -4L35 -8L-59 56L-50 41Z" fill="#e9aa3c"/>
+<path d="M-48 35L34 -26M-7 14L29 -10" fill="none" stroke="#ffdf89" stroke-width="4"/>
+<g transform="translate(-71 84)"><rect x="-16" y="-24" width="32" height="38" rx="3" fill="#9faeb0" stroke="#4a5356" stroke-width="3"/><circle cy="-14" r="4" fill="#4a5356"/><path d="M-18 0H18" fill="none" stroke="#485456" stroke-width="8"/></g>
+<g transform="translate(71 84)"><rect x="-16" y="-24" width="32" height="38" rx="3" fill="#9faeb0" stroke="#4a5356" stroke-width="3"/><circle cy="-14" r="4" fill="#4a5356"/><path d="M-18 0H18" fill="none" stroke="#485456" stroke-width="8"/></g>
+</g>
+<g transform="translate(800 145) rotate(-8)">
+<path d="M-103 -81H103L93 -53L100 -26L86 7L97 48L70 49L64 71L37 59L25 82L-22 69L-37 88L-61 52L-95 66L-83 19L-103 -12L-93 -31Z" fill="#d8a56b" stroke="#714628" stroke-width="4"/>
+<path d="M-96 -27L92 -12M-96 -11L85 4" fill="none" stroke="#22674e" stroke-width="9"/><path d="M-96 -19L89 -4" fill="none" stroke="#fff9e9" stroke-width="2"/>
+</g></g>
+</svg>
