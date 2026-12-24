@@ -1,6 +1,6 @@
 # Midnight at First Snow
 
-**A Christmas mystery for one player and an AI game master · 1–2 hours**
+**A Christmas mystery comedy for one player and an AI game master · About 1–2 hours**
 
 Play in any language your GM speaks. The manuscript is in Korean, but only the GM needs to read it.
 
@@ -14,17 +14,19 @@ Play in any language your GM speaks. The manuscript is in Korean, but only the G
 >
 > You’ve just locked the doors behind the last customer. Someone is welcoming *you*.
 
-It’s ten o’clock on Christmas Eve. First Snow has closed for good. As tonight’s shift supervisor, you’ll turn out the lights after the midnight ceremony.
+It’s ten o’clock on Christmas Eve. First Snow has closed its doors for the last time. Outside, the Christmas market is still going strong. You’re on duty for the final show in the big display window.
 
-But first, your three coworkers and Mr. G, the neighborhood mail carrier, have opened the store for one last customer. After all those years of wrapping other people’s presents, it’s your turn to pick one.
+Downstairs, the Christmas shop sells miniature replicas of neighborhood stores and turns photos of children writing to Santa into keepsake postcards. Tonight, your three coworkers and Mr. C, the neighborhood mail carrier, have opened the store for one last customer. After all those years of wrapping other people’s presents, it’s your turn to pick one.
 
-At midnight, the sleighs overhead send a flurry of paper snow drifting through the atrium.
+At midnight the tree lights up in the square. Three sleighs shower the stage with paper snow.
 
-**Instead of “Merry Christmas,” you hear a scream from the balcony.**
+**A scream rings out from the balcony.**
 
-Mr. G lies motionless by the letter-writing desk. You pull the emergency bell. A snowflake stops inches from your face.
+Mr. C has fallen under the letter-writing desk. You pull the cord on the emergency bell. A snowflake stops inches from your face.
 
-The glass at First Snow holds a perfect copy of the moment the bell rang. While time stands still outside, the four of you wearing silver badges can walk and talk inside that moment.
+> “Boss, that star was on display upstairs. What’s it doing down there?”
+
+Pulling the bell cord calls for help and stops time. Only the four employees wearing silver badges can still move. Pick up an object and an exact copy appears in your hand. The original stays put.
 
 **You have until that snowflake hits the floor. Take all the time you need.**
 
@@ -34,7 +36,7 @@ The glass at First Snow holds a perfect copy of the moment the bell rang. While 
 2. Start a fresh chat with an AI that can read the full Korean manuscript. **Attach `GM-ONLY.md` without opening it.** It contains the solution.
 3. Send the prompt below. To play in another language, write it in that language or add a line naming the language you want.
 
-> Run *Midnight at First Snow* for me as the sole player. Read the entire GM manuscript privately through the last line after §11. If you can’t read it all, tell me before we start. Begin in my language with the 10 p.m. scene in §2A only. Wait for my reply. Continue one scene at a time.
+> Run *Midnight at First Snow* for me as the sole player. Read the entire GM manuscript privately through the last line after §11. If you can’t read it all, tell me before we start. Begin in my language with the 10 p.m. scene in §2A only. Wait for my reply. Let me try the emergency bell before the show. Keep turns short and lead the action when I say “go on.” Leave the deductions to me.
 
 ## Follow your own leads
 
@@ -44,7 +46,7 @@ The AI plays the people in the store. You decide where to go, what to examine, a
 > “I’ll stand where they stood. Can I see the desk from here?”<br>
 > “Which parts of that story did they actually see?”
 
-You can play entirely in chat. For illustrated evidence, open the downloaded `evidence.html` in a browser and enter each four-digit code when the GM gives it to you. Viewing the HTML source on GitHub can spoil later discoveries.
+You can play entirely in chat. For the cast, a map, item illustrations and interactive evidence, open the downloaded `evidence.html` in a browser and enter each four-digit code when the GM gives it to you. Viewing the HTML source on GitHub can spoil later discoveries.
 
 No dice or character sheet required. The [player guide](./player-guide.md) explains how to ask for a hint, replay a moment, or save your investigation for later.
 

@@ -10,13 +10,13 @@
 2. Attach `GM-ONLY.md` to that chat without opening it yourself. The GM needs only this one file.
 3. Tell the GM your preferred language and send this request in your own words or copy it directly.
 
-> Run *Midnight at First Snow* for me as the sole player. Read the entire GM manuscript privately through the last line after §11. If you can’t read it all, tell me before we start. Begin in my language with the 10 p.m. scene in §2A only. Wait for my reply. Continue one scene at a time.
+> Run *Midnight at First Snow* for me as the sole player. Read the entire GM manuscript privately through the last line after §11. If you can’t read it all, tell me before we start. Begin in my language with the 10 p.m. scene in §2A only. Wait for my reply. Let me try the emergency bell before the show. Keep turns short and lead the action when I say “go on.” Leave the deductions to me.
 
 The GM translates dialogue, notes, evidence, and hints as you play. You can switch languages mid-scene. If the AI cannot read the whole file, use a chat that can accept the complete manuscript before starting.
 
 ## Open the illustrated evidence
 
-The viewer is optional. Say “Please describe all the evidence in chat” to play without it.
+The viewer is optional. It includes the cast, a map, individual items and interactive evidence. If the GM has already shown a picture in chat, you can skip its code. Say “Please describe all the evidence in chat” to play without it.
 
 - Open the downloaded `evidence.html` in a browser. The viewer works offline. Avoid opening its source on GitHub, which contains every illustration.
 - When the GM gives you four digits, enter them and press **Enter** or select the envelope. You never need to guess a code.
@@ -25,7 +25,11 @@ The viewer is optional. Say “Please describe all the evidence in chat” to pl
 
 ## Get to know the store
 
-Answer Mr. G in your own words. You can ask the GM who someone is, how you know them, or what just happened. The scene waits while the GM explains.
+At the Christmas shop, M builds miniature houses, B takes orders for collection after the exhibition, and P makes photo postcards. Their guest, Mr. C, delivers the neighborhood mail. Calling someone “the photographer” works just as well as using their initial.
+
+Answer Mr. C in your own words. You can ask the GM who someone is, how you know them, or what just happened. The scene waits while the GM explains. Before the show, you can try the bell without calling for help. Say “end the rehearsal” when you’re ready. A button beside the bell starts time again.
+
+Say **“go on”** to let the GM follow a lead, or **“I’m stuck”** for a nudge. Say **“no hints”** to work it out on your own.
 
 ## Investigate in your own words
 
