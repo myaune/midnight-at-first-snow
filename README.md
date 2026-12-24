@@ -8,6 +8,8 @@ Play in any language your GM speaks. The manuscript is in Korean, but only the G
 
 ![First Snow Department Store on a snowy Christmas Eve](./first-snow.png)
 
+> **Spoiler warning** · Leave `GM-ONLY.md` closed. Attach it to your GM’s chat when you’re ready to play.
+
 > **Night shift log · December 24**
 >
 > `22:00`　Locked the front doors. First Snow is closed for good.<br>
@@ -47,3 +49,10 @@ The AI plays the people in the store. You decide where to go, what to examine, a
 You can play entirely in chat. For illustrated evidence, open the downloaded `evidence.html` in a browser and enter each four-digit code when the GM gives it to you. Viewing the HTML source on GitHub can spoil later discoveries.
 
 No dice or character sheet required. The [player guide](./player-guide.md) explains how to ask for a hint, replay a moment, or save your investigation for later.
+
+
+## Playing and sharing
+
+You’re welcome to play on your own or with a noncommercial group. To invite another detective, share [the game page](https://github.com/myaune/midnight-at-first-snow) so they can start without seeing the solution.
+
+If you stream a session or write a review, please credit **myaune**, link to this page, and flag spoilers in advance. Ask before reselling the game or including its materials in a paid product. Don’t present the work as your own.
