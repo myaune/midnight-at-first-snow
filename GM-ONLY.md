@@ -1,3 +1,5 @@
+> **GM ONLY · SPOILERS** — This file contains the complete solution to *Midnight at First Snow*. Players, close this file and attach it to your GM without reading further. [Return to the game page](./README.md).
+
 # 첫눈백화점
 ### 눈이 멎은 밤  ·  12월 24일
 
