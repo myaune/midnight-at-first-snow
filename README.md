@@ -1,6 +1,6 @@
 # Midnight at First Snow
 
-**A Christmas mystery comedy for one player and an AI game master · 1–2 hour target · v1.4.1**
+**A Christmas mystery comedy for one player and an AI game master · 1–2 hour target · v1.5**
 
 Play in any language your GM speaks. The manuscript is in Korean, but only the GM needs to read it.
 
@@ -36,7 +36,7 @@ Pulling the bell cord calls for help and stops time. Only the four employees wea
 2. Start a fresh chat with an AI that can read the full Korean manuscript. **Attach `GM-ONLY.md` without opening it.** It contains the solution.
 3. Send the prompt below. To play in another language, write it in that language or add a line naming the language you want.
 
-> Run *Midnight at First Snow* for me as the sole player. Read the entire GM manuscript privately through the last line after §11. If you can’t read it all, tell me before we start. Begin in my language with the 10 p.m. scene in §2A only. Wait for my reply. Let me try the emergency bell before the show. Keep turns short and lead the action when I say “go on.” Show me each illustration or its code as I reach it. Explain the controls. Let me decide what to look for. Give hints or solutions only when I explicitly ask for them.
+> Run *Midnight at First Snow* for me as the sole player. Read the entire GM manuscript privately through the last line after §11. If you can’t read it all, tell me before we start. Begin in my language with the 10 p.m. scene in §2A only. Wait for my reply. Let me try the emergency bell before the show. When I say “go on,” finish the current action. Use my discoveries in the next scene and leave unsolved problems to me. Show me each illustration or its code as I reach it. Explain the controls. Let me decide what to look for. Give hints or solutions only when I explicitly ask for them.
 
 ## Follow your own leads
 

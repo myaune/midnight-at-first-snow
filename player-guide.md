@@ -10,18 +10,18 @@
 2. Attach `GM-ONLY.md` to that chat without opening it yourself. The GM needs only this one file.
 3. Tell the GM your preferred language and send this request in your own words or copy it directly.
 
-> Run *Midnight at First Snow* for me as the sole player. Read the entire GM manuscript privately through the last line after §11. If you can’t read it all, tell me before we start. Begin in my language with the 10 p.m. scene in §2A only. Wait for my reply. Let me try the emergency bell before the show. Keep turns short and lead the action when I say “go on.” Show me each illustration or its code as I reach it. Explain the controls. Let me decide what to look for. Give hints or solutions only when I explicitly ask for them.
+> Run *Midnight at First Snow* for me as the sole player. Read the entire GM manuscript privately through the last line after §11. If you can’t read it all, tell me before we start. Begin in my language with the 10 p.m. scene in §2A only. Wait for my reply. Let me try the emergency bell before the show. When I say “go on,” finish the current action. Use my discoveries in the next scene and leave unsolved problems to me. Show me each illustration or its code as I reach it. Explain the controls. Let me decide what to look for. Give hints or solutions only when I explicitly ask for them.
 
 The GM translates dialogue, notes, evidence, and hints as you play. You can switch languages mid-scene. If the AI cannot read the whole file, use a chat that can accept the complete manuscript before starting.
 
-## Open the illustrated evidence · v1.4.1
+## Open the illustrated evidence · v1.5
 
 The viewer is optional. It includes the cast, a map, individual items and interactive evidence. If the GM has already shown a picture in chat, you can skip its code. Say “Please describe all the evidence in chat” to play without it.
 
 - Open the downloaded `evidence.html` in a browser. The viewer works offline. Avoid opening its source on GitHub, which contains every illustration.
 - When the GM gives you four digits, enter them and press **Enter** or select the envelope. You never need to guess a code.
 - Use **+** to open another envelope. Select a number to return to one you’ve opened. The magnifying glass enlarges the picture or fits it to the window.
-- On a work surface, open each code as you receive it, using **+** in the same tab. Drag one piece at a time with your mouse or finger. You can also select its number, move with the arrow keys and press Enter to place it. **↺** resets positions. A static image in chat or on GitHub is a preview. Use the HTML viewer to move the pieces, pause the show or drag the playback slider.
+- On a work surface, open each code as you receive it, using **+** in the same tab. Drag one piece at a time with your mouse or finger. You can also select its number, move with the arrow keys and press Enter to place it. **↺** resets positions. A **✓** marks a completed discovery. Its result stays available in the same tab. Tell the GM what you found. A static image in chat or on GitHub is a preview. Use the HTML viewer to move the pieces, pause the show or drag the playback slider.
 - Tell the GM what you tried and what you noticed. The viewer and the chat don’t share a screen. Reloading the page clears the open envelopes, so keep the codes in your notes.
 
 ## Get to know the store
