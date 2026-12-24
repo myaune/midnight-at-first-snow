@@ -1,6 +1,6 @@
 # Midnight at First Snow
 
-**A Christmas mystery comedy for one player and an AI game master · About 1–2 hours**
+**A Christmas mystery comedy for one player and an AI game master · 1–2 hour target · v1.4.1**
 
 Play in any language your GM speaks. The manuscript is in Korean, but only the GM needs to read it.
 
@@ -16,7 +16,7 @@ Play in any language your GM speaks. The manuscript is in Korean, but only the G
 
 It’s ten o’clock on Christmas Eve. First Snow has closed its doors for the last time. Outside, the Christmas market is still going strong. You’re on duty for the final show in the big display window.
 
-Downstairs, the Christmas shop sells miniature replicas of neighborhood stores and turns photos of children writing to Santa into keepsake postcards. Tonight, your three coworkers and Mr. C, the neighborhood mail carrier, have opened the store for one last customer. After all those years of wrapping other people’s presents, it’s your turn to pick one.
+Downstairs, the Christmas shop sells miniature replicas of neighborhood stores and turns photos of children writing to Santa into keepsake postcards. Tonight, your three coworkers and Mr. C, the neighborhood mail carrier, turn to you and bow as if you were their very last customer. After all those years of wrapping other people’s presents, it’s your turn to pick one.
 
 At midnight the tree lights up in the square. Three sleighs shower the stage with paper snow.
 
@@ -24,7 +24,7 @@ At midnight the tree lights up in the square. Three sleighs shower the stage wit
 
 Mr. C has fallen under the letter-writing desk. You pull the cord on the emergency bell. A snowflake stops inches from your face.
 
-> “Boss, that star was on display upstairs. What’s it doing down there?”
+> “That looks just like the star on display upstairs!”
 
 Pulling the bell cord calls for help and stops time. Only the four employees wearing silver badges can still move. Pick up an object and an exact copy appears in your hand. The original stays put.
 
@@ -36,7 +36,7 @@ Pulling the bell cord calls for help and stops time. Only the four employees wea
 2. Start a fresh chat with an AI that can read the full Korean manuscript. **Attach `GM-ONLY.md` without opening it.** It contains the solution.
 3. Send the prompt below. To play in another language, write it in that language or add a line naming the language you want.
 
-> Run *Midnight at First Snow* for me as the sole player. Read the entire GM manuscript privately through the last line after §11. If you can’t read it all, tell me before we start. Begin in my language with the 10 p.m. scene in §2A only. Wait for my reply. Let me try the emergency bell before the show. Keep turns short and lead the action when I say “go on.” Leave the deductions to me.
+> Run *Midnight at First Snow* for me as the sole player. Read the entire GM manuscript privately through the last line after §11. If you can’t read it all, tell me before we start. Begin in my language with the 10 p.m. scene in §2A only. Wait for my reply. Let me try the emergency bell before the show. Keep turns short and lead the action when I say “go on.” Show me each illustration or its code as I reach it. Explain the controls. Let me decide what to look for. Give hints or solutions only when I explicitly ask for them.
 
 ## Follow your own leads
 
